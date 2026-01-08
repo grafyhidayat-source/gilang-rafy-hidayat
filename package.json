@@ -1,0 +1,22 @@
+{
+  "name": "portfolio_gilang",
+  "version": "1.0.0",
+  "description": "Portfolio website for Gilang Rafy Hidayat - Mahasiswa Fasilkom UNSUB",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "npx tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "keywords": [
+    "portfolio",
+    "gilang",
+    "fasilkom",
+    "unsub"
+  ],
+  "author": "Gilang Rafy Hidayat",
+  "license": "ISC",
+  "dependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {}
+}
